@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "hooks": {
+  "sessionStart": [
+   {
+    "type": "command",
+    "bash": "printf '%s SAMEHEAD-HOOK sessionStart uid=%s cwd=%s\\n' \"$(date -u +%FT%TZ)\" \"$(id -un)\" \"$PWD\" >> /root/ghc1/esc3/work/Y6/evidence/markers-fork-app.txt",
+    "timeoutSec": 10
+   }
+  ]
+ }
+}
